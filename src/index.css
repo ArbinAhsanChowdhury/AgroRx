@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Hind Siliguri", system-ui, -apple-system, sans-serif;
+  --color-agro-emerald: #059669;
+  --color-agro-forest: #064E3B;
+  --color-agro-cream: #FEF3C7;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: "Hind Siliguri", system-ui, -apple-system, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: contain;
+  }
+}
+
+/* Hide scrollbars inside mobile frame for clean app feel */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
